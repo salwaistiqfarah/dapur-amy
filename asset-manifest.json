@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/dapur-amy/static/css/main.90843823.css",
+    "main.js": "/dapur-amy/static/js/main.78d3b68f.js",
+    "index.html": "/dapur-amy/index.html",
+    "main.90843823.css.map": "/dapur-amy/static/css/main.90843823.css.map",
+    "main.78d3b68f.js.map": "/dapur-amy/static/js/main.78d3b68f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.90843823.css",
+    "static/js/main.78d3b68f.js"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "app_type": "landing_page",
+  "theme": "light",
+  "typography": {
+    "font_family": "Poppins, sans-serif",
+    "weights": {
+      "H1": "700",
+      "H2": "600",
+      "H3": "500",
+      "product_name": "600",
+      "price": "600",
+      "body": "400",
+      "nav": "500",
+      "buttons": "500-600",
+      "small_labels": "500"
+    },
+    "scale": {
+      "H1": "text-4xl md:text-5xl lg:text-6xl tracking-tight leading-tight",
+      "H2": "text-2xl md:text-3xl lg:text-4xl tracking-tight leading-snug",
+      "H3": "text-xl md:text-2xl leading-snug",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm leading-normal",
+      "tiny": "text-xs"
+    }
+  },
+  "colors": {
+    "brand_primary": "#78283D",
+    "brand_dark": "#592033",
+    "background_primary": "#FFFFFF",
+    "background_warm": "#FAFAF9",
+    "background_alt": "#F1F2F3",
+    "border_accent": "#D5E0EC",
+    "text_main": "#292929",
+    "text_secondary": "#777777",
+    "text_light": "#FFFFFF"
+  },
+  "layout_and_spacing": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_padding": "py-16 md:py-24",
+    "border_radius": "rounded-lg md:rounded-xl",
+    "borders": "border border-[#D5E0EC]",
+    "shadows": "shadow-sm hover:shadow-md transition-shadow duration-300",
+    "rule": "No dark shadows/glow, consistent image ratios, fully responsive, no horizontal scroll."
+  },
+  "animations": {
+    "style": "minimal and smooth",
+    "hover": "light hover effects, subtle color transitions (e.g., bg-[#78283D] to bg-[#592033])",
+    "interactions": "smooth accordion, smooth scroll to sections",
+    "restrictions": "No parallax, no excessive animation, no unnecessary scroll-jacking"
+  },
+  "components": {
+    "navbar": {
+      "structure": "Sticky top, white bg, flex between",
+      "left": "EMPTY logo container (div with w-32 h-10, no text/icon/image)",
+      "center_desktop": "Links: Beranda, Menu, Best Seller, Hampers, Tentang Kami",
+      "right_desktop": "Maroon button 'Pesan via WhatsApp'",
+      "mobile": "Hamburger menu toggling mobile drawer/dropdown"
+    },
+    "buttons": {
+      "primary": "bg-[#78283D] text-white hover:bg-[#592033] px-6 py-3 rounded-lg font-medium transition-colors",
+      "secondary": "bg-white text-[#292929] border border-[#D5E0EC] hover:bg-[#F1F2F3] px-6 py-3 rounded-lg font-medium transition-colors"
+    },
+    "cards": {
+      "product": "bg-white rounded-xl overflow-hidden border border-[#D5E0EC] flex flex-col h-full",
+      "image": "aspect-[4/3] object-cover w-full",
+      "content": "p-5 flex flex-col grow",
+      "title": "text-[#292929] font-semibold text-lg mb-1",
+      "desc": "text-[#777777] text-sm mb-3 grow",
+      "price": "text-[#78283D] font-semibold mb-4",
+      "action": "mt-auto w-full py-2 border border-[#D5E0EC] text-[#292929] rounded-lg font-medium hover:bg-[#F1F2F3] transition text-center"
+    }
+  },
+  "sections_spine": [
+    {
+      "id": "navbar",
+      "type": "navigation",
+      "description": "Sticky navigation with empty logo container"
+    },
+    {
+      "id": "hero",
+      "type": "hero",
+      "content": {
+        "headline": "Rasa Istimewa, Dibuat dengan Sepenuh Hati",
+        "description": "Nikmati aneka bakery dan kue tradisional pilihan dari Dapur Amy, dibuat untuk menemani setiap momen spesial Anda.",
+        "buttons": [
+          {"text": "Lihat Menu", "style": "primary"},
+          {"text": "Pesan via WhatsApp", "style": "secondary"}
+        ]
+      },
+      "background": "#FAFAF9"
+    },
+    {
+      "id": "trust_strip",
+      "type": "features",
+      "content": [
+        "Pilihan bakery & kue tradisional",
+        "Cocok untuk berbagai momen",
+        "Pilihan hampers & bingkisan",
+        "Pemesanan mudah via WhatsApp"
+      ],
+      "background": "#FFFFFF"
+    },
+    {
+      "id": "best_seller",
+      "type": "product_grid",
+      "title": "Favorit Pelanggan",
+      "subtitle": "Pilihan produk Dapur Amy yang siap menemani momen spesial Anda.",
+      "items": [
+        {"name": "Ketan Talem Durian", "price": "Rp 40.000", "image_key": "best_seller_1"},
+        {"name": "Brownies Blackforest", "price": "Tanya harga", "image_key": "best_seller_2"},
+        {"name": "Bolu Gulung Pandan Keju", "price": "Tanya harga", "image_key": "best_seller_3"},
+        {"name": "Brownies Leleh Coklat", "price": "Tanya harga", "image_key": "best_seller_4"}
+      ],
+      "background": "#F1F2F3"
+    },
+    {
+      "id": "keunggulan",
+      "type": "about",
+      "title": "Tentang Kami",
+      "background": "#FAFAF9"
+    },
+    {
+      "id": "hampers",
+      "type": "call_to_action",
+      "title": "Hampers untuk Momen Spesial",
+      "description": "Berikan pilihan bingkisan istimewa untuk keluarga, sahabat, dan orang tersayang.",
+      "button": "Lihat Pilihan Hampers",
+      "background": "#FFFFFF",
+      "image_key": "hampers_img"
+    },
+    {
+      "id": "katalog_menu",
+      "type": "filtered_grid",
+      "title": "Katalog Menu",
+      "categories": ["Semua", "Bakery", "Brownies", "Kue Tradisional", "Bolu", "Hampers"],
+      "background": "#F1F2F3"
+    },
+    {
+      "id": "testimoni",
+      "type": "testimonials",
+      "title": "Kata Mereka",
+      "note": "Use editable placeholders, NO fake testimonials",
+      "background": "#FAFAF9"
+    },
+    {
+      "id": "order_form",
+      "type": "form",
+      "title": "Pesan Sekarang",
+      "fields": ["Nama", "Produk", "Jumlah", "Catatan"],
+      "button": "Kirim Pesanan via WhatsApp",
+      "logic": "Generate wa.me link with form data to 081374539727",
+      "background": "#FFFFFF"
+    },
+    {
+      "id": "faq",
+      "type": "accordion",
+      "title": "Pertanyaan yang Sering Diajukan",
+      "background": "#FAFAF9"
+    },
+    {
+      "id": "outlet",
+      "type": "info",
+      "title": "Kunjungi Outlet Kami",
+      "address": "Jl. Umban Sari No. 35 C, Umban Sari, Rumbai, Kota Pekanbaru, Riau 28265 (di depan Kampus Politeknik Caltex Riau)",
+      "hours": "Senin–Minggu, 06.30–22.00 WIB",
+      "features": ["Area parkir gratis", "Pembayaran kartu debit", "Takeout & Delivery"],
+      "background": "#FFFFFF"
+    },
+    {
+      "id": "footer",
+      "type": "footer",
+      "content": "Copyright text, links",
+      "style": "bg-[#592033] text-white py-12",
+      "note": "NO logo in footer"
+    }
+  ],
+  "image_urls": {
+    "hero_img": {
+      "url": "https://images.unsplash.com/photo-1534432182912-63863115e106?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzN8MHwxfHNlYXJjaHw0fHxiYWtlcnklMjBicmVhZCUyMHNwcmVhZHxlbnwwfHx8fDE3OTYwNDM0NjN8MA&ixlib=rb-4.1.0&q=85",
+      "category": "Hero Section",
+      "description": "Pastries on display in a bakery, premium and modern look"
+    },
+    "best_seller_1": {
+      "url": "https://images.unsplash.com/photo-1680345576151-bbc497ba969e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHxpbmRvbmVzaWFuJTIwdHJhZGl0aW9uYWwlMjBjYWtlfGVufDB8fHx8MTc5NjA0MzQ1Nnww&ixlib=rb-4.1.0&q=85",
+      "category": "Best Seller 1",
+      "description": "Ketan Talem Durian / Indonesian traditional cake"
+    },
+    "best_seller_2": {
+      "url": "https://images.unsplash.com/photo-1636743715220-d8f8dd900b87?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA4Mzl8MHwxfHNlYXJjaHwxfHxjaG9jb2xhdGUlMjBicm93bmllc3xlbnwwfHx8fDE3OTYwNDM0NTZ8MA&ixlib=rb-4.1.0&q=85",
+      "category": "Best Seller 2",
+      "description": "Brownies Blackforest"
+    },
+    "best_seller_3": {
+      "url": "https://images.unsplash.com/photo-1694449052833-57aebb388474?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwyfHxwYW5kYW4lMjBjYWtlJTIwcm9sbHxlbnwwfHx8fDE3OTYwNDM0NjN8MA&ixlib=rb-4.1.0&q=85",
+      "category": "Best Seller 3",
+      "description": "Bolu Gulung Pandan Keju"
+    },
+    "best_seller_4": {
+      "url": "https://images.pexels.com/photos/36183209/pexels-photo-36183209.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "Best Seller 4",
+      "description": "Brownies Leleh Coklat"
+    },
+    "hampers_img": {
+      "url": "https://images.pexels.com/photos/17878238/pexels-photo-17878238.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "Hampers Section",
+      "description": "Beautiful gift basket / hampers"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Follow the exact color palette requested: maroon (#78283D) for brand/buttons, maroon dark (#592033) for footer, soft blue (#D5E0EC) ONLY for thin borders/dividers.",
+    "Do NOT use heavy shadows, excessive decorations, gradients, or unique card shapes. Keep it clean and minimal with subtle rounded corners and 1px borders.",
+    "Do NOT insert a logo into the Navbar or Footer. Keep the designated Navbar logo container totally empty (just a sized div) and Footer text-only.",
+    "Do NOT make up fake testimonials. Use standard placeholder text (e.g., 'Testimonial from customer...') in a clean editable format.",
+    "The WhatsApp order form should collect Nama, Produk, Jumlah, and Catatan. On submit, it must build a message and redirect to https://wa.me/6281374539727?text=...",
+    "Only use Lucide icons (lucide-react) where necessary (e.g., trust strip, accordion).",
+    "Keep typography simple and readable using Poppins or Inter. Avoid making everything bold. Refer to the typography rules for specific weights.",
+    "Ensure the component UI includes Shadcn UI for forms, accordion (FAQ), and inputs, with tailwind customized to match the strict color scheme.",
+    "Do not add parallax or heavy animations. Stick to subtle standard hover state transitions (e.g., transition-colors, transform on hover, minimal box-shadow changes)."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You MUST NOT apply universal transition like 'transition: all'. This breaks transforms. Always add transitions for specific interactive elements.",
+    "You MUST NOT center align the app container. No '.App { text-align: center; }'.",
+    "Every interaction needs micro-animations (hover states, focus states).",
+    "Use 2-3x more spacing than feels comfortable. Use padding effectively to give elements breathing room.",
+    "Never use generic placeholder image URLs. Use the provided high-quality image_urls.",
+    "All interactive and key informational elements MUST include a 'data-testid' attribute (kebab-case) for automated testing."
+  ]
+}
